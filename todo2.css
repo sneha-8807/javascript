@@ -1,0 +1,72 @@
+/* .navber {
+    background-color: rgb(233, 72, 104);
+    width: 1250px;
+    height: 70px;
+    color: aliceblue;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+} */
+
+/* .navber ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0;
+    margin: 0;
+} */
+ /* form {
+    background-color: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 30px 35px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgb(31, 18, 18);
+}
+
+h3 {
+    text-align: top left;
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 80%;
+    height: 28px;
+}
+    fieldset,
+input,
+label {
+    margin: 5px;
+}
+
+.task-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-input input {
+    flex: 1; */
+/* }
+
+
+button {
+    border: none;
+    padding: 6px 12px;
+    background: rgb(233, 72, 104);
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+} */

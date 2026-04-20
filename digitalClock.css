@@ -1,0 +1,42 @@
+body {
+    background-color: #19aaa3;
+    color: #fff;
+}
+
+.center {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+#clock {
+    font-size: 40px;
+    font: bold;
+    background-color: rgb(216, 39, 78);
+    padding: 20px 50px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(85, 26, 40, 0.8);
+}
+
+
+#banner {
+    font-size: 20px;
+}
+
+#banner2 {
+    padding-top: 20px;
+}
+
+#date {
+    font-size: 20px;
+    background-color: rgb(22, 128, 70);
+    padding: 15px 30px;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgb(16, 83, 46);
+}

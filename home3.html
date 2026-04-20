@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial;
+            background-color: #e8f9ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="welcome"></h1>
+
+    <script>
+        // 1. Get data from localStorage
+        let user = localStorage.getItem("userName");
+
+        // 2. Show data on page
+        document.getElementById("welcome").innerText =
+            "Welcome, " + user + " 👋";
+    </script>
+
+</body>
+</html>
